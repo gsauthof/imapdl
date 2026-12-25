@@ -202,6 +202,12 @@ setups, yet.
 - [RFC 3348 - The Internet Message Action Protocol (IMAP4) Child Mailbox Extension](http://tools.ietf.org/html/rfc3348), Informational, 2002
 
 
+## Repository Remote Location
+
+The main remote location of this repository is:
+https://codeberg.org/gms/imapdl
+
+
 [asio]:    http://www.boost.org/doc/libs/1_55_0/libs/asio/
 [boost]:   http://www.boost.org/
 [botan]:   http://botan.randombit.net/
